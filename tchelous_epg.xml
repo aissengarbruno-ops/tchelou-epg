@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Tchelou Africa EPG">
+
+  <channel id="6">
+    <display-name>Tchelou Africa</display-name>
+  </channel>
+
+  <!-- Day 1 -->
+  <programme start="20260326060000 +0100" stop="20260326080000 +0100" channel="tchelou.africa">
+    <title>Morning Show</title>
+    <desc>News, talk and local updates</desc>
+  </programme>
+
+  <programme start="20260326080000 +0100" stop="20260326100000 +0100" channel="tchelou.africa">
+    <title>Music Time</title>
+    <desc>Best African hits</desc>
+  </programme>
+
+  <programme start="20260326100000 +0100" stop="20260326120000 +0100" channel="tchelou.africa">
+    <title>African Movie</title>
+    <desc>Popular African cinema</desc>
+  </programme>
+
+  <programme start="20260326120000 +0100" stop="20260326140000 +0100" channel="tchelou.africa">
+    <title>Sports Highlights</title>
+    <desc>Football and sports recap</desc>
+  </programme>
+
+  <programme start="20260326140000 +0100" stop="20260326160000 +0100" channel="tchelou.africa">
+    <title>Documentary</title>
+    <desc>African culture and history</desc>
+  </programme>
+
+  <programme start="20260326160000 +0100" stop="20260326180000 +0100" channel="tchelou.africa">
+    <title>Kids Show</title>
+    <desc>Cartoons and educational content</desc>
+  </programme>
+
+  <programme start="20260326180000 +0100" stop="20260326200000 +0100" channel="tchelou.africa">
+    <title>Evening News</title>
+    <desc>Daily news bulletin</desc>
+  </programme>
+
+  <programme start="20260326200000 +0100" stop="20260326220000 +0100" channel="tchelou.africa">
+    <title>Prime Time Movie</title>
+    <desc>Featured movie of the day</desc>
+  </programme>
+
+  <programme start="20260326220000 +0100" stop="20260327000000 +0100" channel="tchelou.africa">
+    <title>Late Night Show</title>
+    <desc>Entertainment and interviews</desc>
+  </programme>
+
+</tv>
